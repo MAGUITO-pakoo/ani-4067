@@ -1,0 +1,19 @@
+Images paires et impaires :
+Les trames impaires lisent l'index après la libération et montrent l'image qu'on vient de peindre. Les trames paires le lisent avant et montrent celle de la trame d'avant, la trame 2 montre la 1, la 4 montre la 3. 
+
+Avec une seule image :
+1 10 -
+2 20 10
+3 30 10
+4 40 10
+5 50 10
+6 60 10
+7 70 10
+8 80 10
+SAUT MIN 10
+SAUT MAX 10
+TREMBLE NON
+Il n'y a qu'un seul emplacement, donc les trois modes désignent la même image et la faute ne se voit pas. 
+
+La bonne lecture :
+Il faut lire l'index de la dernière image relâchée après ReleaseImage, parce qu'il désigne alors l'image qu'on vient de peindre.

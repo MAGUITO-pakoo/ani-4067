@@ -1,0 +1,8 @@
+Mes trente lignes :
+Je n'ai pas fait tourner ma salle avec trois images. Avec trois images, l'image employée fait 0, 1, 2, 0, 1, 2, comme dans mon dernier scénario.
+
+Le minimum d'images :
+avec L = 1, deux images suffisent (0 conflit), alors qu'une seule en donne 5 sur 6. Avec L = 2, deux images donnent encore 4 conflits, il en faut trois pour arriver à 0. 
+
+Sur le simulateur :
+Ça n'apporte rien, le compositeur lit l'image après le rendu, donc L vaut 0 et une seule image suffit. Ça montre juste que mon code ne dépend pas d'une seule image.
