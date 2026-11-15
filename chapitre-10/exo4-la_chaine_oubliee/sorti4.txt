@@ -1,0 +1,15 @@
+1 wait OK
+2 begin OK
+3 acquire OK 0
+4 release OK
+5 acquire OK 0
+6 release OK
+7 end OK
+8 wait OK
+9 begin OK
+10 acquire OK 1
+11 release OK
+12 end OK AVERT D
+JOURNAL 0
+AVERTISSEMENTS 1
+SILENCIEUX 0
