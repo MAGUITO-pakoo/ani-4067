@@ -1,0 +1,8 @@
+Le défaut neutre :
+L'interface commune donne à chaque méthode du casque seul un corps par défaut, un corps neutre. Par exemple GetVulkanRequirements rend des exigences vides et true, et BindVulkan accepte tout sans rien faire. Une application écrite pour le casque peut donc appeler ces méthodes sur le simulateur : elles réussissent sans rien faire, et l'application n'a pas besoin de savoir quel backend tourne.
+
+Les crochets de test :
+DebugSetHead pose la tête directement, et DebugPushSample injecte un échantillon de suivi daté, sans lire l'horloge. Ils servent aux tests : on impose une pose et un instant, et on retrouve les mêmes valeurs à chaque fois. Le vrai casque ne peut pas les offrir, parce que la pose vient du matériel et du runtime : l'application ne décide pas où est la tête de la personne ni l'heure du capteur.
+
+L'image :
+Les SEUL_A qui touchent la carte graphique ou les images sont GetVulkanRequirements, GetVulkanPhysicalDevice, BindVulkan, CreateHmdSwapchains et SubmitEyes (et aussi GetVisibilityMask). Le simulateur n'en a pas besoin : il n'y a pas de runtime qui impose une carte graphique ni qui fabrique les images. C'est l'application qui crée ses images, la chaîne ne fait que les retenir, et rien ne les compose sur un casque.

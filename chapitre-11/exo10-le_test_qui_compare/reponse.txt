@@ -1,0 +1,8 @@
+Ce qui varie :
+Si l'instant venait de l'horloge, il changerait à chaque exécution : l'heure de départ n'est jamais la même, et l'écart entre deux images varie un peu aussi. Même avec la même pose, la colonne I du fichier serait différente, donc le fichier ne serait jamais identique.
+
+Le remède :
+Mon test ne lit jamais l'heure. L'instant de l'image t vaut t × p, avec p la période calculée à partir de la cadence, et la pose de la tête est scriptée (position de départ, pas de lacet, pas en x). Tout est calculé, donc j'ai lancé le test deux fois et les deux sorties sont identiques à l'octet.
+
+La preuve :
+On ferait tourner ce même test, avec la même pose scriptée et la même horloge, sur chaque backend, puis on comparerait les fichiers. S'ils sont égaux, les deux backends calculent la même chose. Sans ça, on ne compare que des impressions : le programme démarre et l'image apparaît.
