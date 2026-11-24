@@ -1,0 +1,8 @@
+Le chemin fautif :
+C'est le continue, à l'image 3 (le signe C). Il saute le End écrit en bas de la boucle, donc la trame reste ouverte. À l'image suivante Wait et Begin sont refusés (2 refus), et cette image ne rend rien : sans garde j'ai 2 images rendues, contre 3 avec garde.
+
+Pourquoi le destructeur :
+Le destructeur s'exécute toujours quand on quitte le bloc, que ce soit par la fin normale, par un continue ou par un return. Je n'ai plus de End à écrire à chaque sortie, donc je ne peux plus en oublier un. Avec le garde j'ai 6 débuts et 6 fins, et 0 refus. J'ai aussi interdit de copier la classe, sinon une copie fermerait la trame une deuxième fois.
+
+Le return :
+À l'image 6 (le signe R) la boucle s'arrête. Sans garde, la trame reste ouverte (OUVERTE OUI, 5 débuts pour 4 fins) et la session refuserait la suite. Avec garde, le destructeur ferme la trame avant de sortir (OUVERTE NON, 6 débuts pour 6 fins).

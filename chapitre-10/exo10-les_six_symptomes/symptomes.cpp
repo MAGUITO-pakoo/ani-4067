@@ -1,0 +1,38 @@
+#include <iostream>
+#include <string>
+#include <vector>
+
+int main() {
+    int N;
+    std::cin >> N;
+    int muettes = 0;
+
+    for (int i = 1; i <= N; ++i) {
+        std::string fin, instant, pose, espace;
+        int g, d;
+        std::cin >> fin >> g >> d >> instant >> pose >> espace;
+
+        std::vector<std::string> symptomes;
+        if (fin == "JAMAIS") symptomes.push_back("FIGE");
+        if (fin == "SI_RENDU") symptomes.push_back("NE_REPART_PAS");
+        if (g == 0) symptomes.push_back("OEIL_NOIR_G");
+        if (d == 0) symptomes.push_back("OEIL_NOIR_D");
+        if (instant == "N") symptomes.push_back("TREMBLE");
+        if (pose == "F") symptomes.push_back("DE_TRAVERS");
+        if (espace == "L") symptomes.push_back("DECALE");
+
+        std::cout << i << " CASQUE";
+        if (symptomes.empty()) {
+            std::cout << " AUCUN";
+        } else {
+            for (const std::string &s : symptomes) std::cout << " " << s;
+        }
+        std::cout << "\n";
+
+        bool dit = (fin != "TOUJOURS") || g == 0 || d == 0;
+        std::cout << i << " SIMULATEUR " << (dit ? "DIT" : "MUET") << "\n";
+        if (!symptomes.empty() && !dit) ++muettes;
+    }
+    std::cout << "MUETTES " << muettes << "\n";
+    return 0;
+}

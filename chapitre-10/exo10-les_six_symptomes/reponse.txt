@@ -1,0 +1,8 @@
+Ce que le simulateur dit :
+Il signale deux sortes de fautes : une fin de trame qui n'est pas appelée à chaque image (JAMAIS et SI_RENDU, mes applications 2 et 3) et une chaîne absente dans la projection (mon application 4, l'œil droit). Dans ces cas il écrit un message au journal ou un avertissement tout de suite.
+
+Ce qu'il tait :
+Un instant faux (application 5), une pose relue (application 6) et un mauvais espace (application 6 aussi). Il ne peut pas les voir parce qu'il ne compose rien et ne reprojette pas : l'image affichée est celle du rendu, donc une pose ou un instant faux ne change rien chez lui. Ces deux applications ont des symptômes sur un casque et le simulateur reste muet (MUETTES 2).
+
+Plus sévère :
+On développe sur le simulateur, pas sur un casque, donc ce qu'il laisse passer, on ne le voit que chez l'utilisateur. Il doit donc signaler même ce qui ne le gêne pas lui. Par exemple l'application 4 : il avertit pour l'œil noir alors qu'il pourrait l'ignorer, et c'est bien. Les applications 5 et 6 montrent ce qui manque : un simulateur plus sévère les signalerait aussi.

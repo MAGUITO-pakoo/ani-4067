@@ -1,0 +1,8 @@
+Négligeable :
+Sur mes cinq images, la position bouge de 0 à 13 mm (5 mm en moyenne) et le lacet de 0 à 2,2 degrés (0,77 degré en moyenne, soit 770 millièmes). En moyenne c'est petit, donc je dirais négligeable. Mais pas partout : l'image 3 dépasse deux degrés (2200), donc quand la tête tourne vite ça se voit.
+
+Seuil :
+Mon d vaut 11 ms. Pour dépasser un degré, soit 1000 millièmes, il faut une vitesse v telle que v × 11 > 1000, donc v > 1000 / 11, ce qui fait environ 91 degrés par seconde. Ma vitesse moyenne est de 70, donc en dessous, mais l'image 3 va plus vite que ça.
+
+Ce que corrige le compositeur :
+Il corrige l'écart entre la pose du rendu, celle avec laquelle l'image a été dessinée, et la vraie pose de la tête au moment de l'affichage. Pour ça il a besoin que la couche porte la pose du rendu, et pas la pose relue à la fin de trame.
