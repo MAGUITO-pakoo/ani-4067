@@ -1,0 +1,8 @@
+Première mesure :
+Dans vsync_active, la carte (2100 µs) et le processeur (2600 µs) travaillent très peu, mais l'intervalle entre deux images est de 16666 µs, soit 60 images par seconde. C'est la fréquence de l'écran : le programme attend la synchronisation verticale. Le verdict est ATTENTE.
+
+Seconde mesure :
+Dans vsync_coupee, les temps de travail sont les mêmes (2100 et 2600), mais l'intervalle tombe à 2750 µs, soit 363 images par seconde, donc dans le budget. Le travail n'a pas changé, seule l'attente a disparu. Dans scene_lourde, au contraire, la carte limite vraiment (9800 µs).
+
+L'optimiseur pressé :
+Il aurait vu 60 images par seconde au lieu de 90 et aurait conclu que le programme est lent. Il aurait réduit les ordres de dessin, les ombres ou la résolution. Rien n'aurait changé : la carte et le processeur ne sont pas la limite, et l'intervalle reste collé à 16666 µs tant que la synchronisation verticale attend. On n'optimise pas un programme qui attend.

@@ -1,0 +1,7 @@
+6
+scene 1800 U
+entrees 300 U
+ombres 1200 U
+elimination 400 U
+pixels 3600 V
+ordres 900 V

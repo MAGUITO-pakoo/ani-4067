@@ -1,0 +1,8 @@
+Le classement :
+Le poste le plus cher est post_traitement avec 1140 µs, puis ombres avec 410, textures avec 230 et brouillard avec 30. Le dernier, instanciation, a un coût négatif de -1220. Le total fait 590 µs sur 6120, et il reste 5530 µs qu'aucun interrupteur ne touche.
+
+La surprise :
+Quand je coupe l'instanciation, le temps monte de 6120 à 7340 : ce poste fait donc gagner du temps au lieu d'en coûter. C'est normal, il regroupe les objets identiques en très peu d'ordres de dessin, et sans lui on retombe sur un ordre par objet, qui coûte bien plus cher. Ce n'est pas une erreur de mesure.
+
+Ce qui dépend des pixels :
+Le post-traitement grossirait si on montait la résolution, parce qu'un effet écran coûte selon le nombre de pixels à traiter. Les ombres et l'instanciation dépendent plutôt de ce qu'on dessine, donc du nombre d'objets, et ils changeraient peu.

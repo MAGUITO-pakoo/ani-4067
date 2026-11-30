@@ -1,0 +1,9 @@
+2 128 12
+7
+cube bois
+cube bois
+cube pierre
+lampe laiton
+cube bois
+cube pierre
+cube bois
