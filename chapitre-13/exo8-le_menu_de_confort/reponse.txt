@@ -5,6 +5,7 @@ Mes libellés :
 4. La vitesse : « Aller plus ou moins vite quand j'avance avec le manche ».
 
 Le lecteur :
-
+Je n'ai pas pu faire lire mes libellés à quelqu'un qui n'a jamais mis de casque avant de rendre, donc je ne peux pas dire ce qu'une autre personne en a compris. En les relisant moi-même en essayant de faire comme si je ne connaissais rien, j'ai vu deux endroits qui pourraient poser problème. « Sauter d'un endroit à l'autre en visant le sol » n'explique pas qu'on se retrouve directement à l'endroit visé, et « petits coups d'un seul coup » est lourd à lire : je le remplacerais par « tourner par petits sauts ». Je referais le test avec une vraie personne pour vérifier.
 
 Pourquoi avant :
+Quelqu'un qui a déjà mal au cœur n'a pas envie de chercher un menu, il a déjà la tête qui tourne. Si le choix se fait avant d'entrer dans la salle, personne n'est malade en cherchant. Et si la personne ne choisit rien, le programme met les réglages les plus doux : sauter d'un endroit à l'autre, tourner par petits coups, bords de l'image assombris, pas d'accélération.
