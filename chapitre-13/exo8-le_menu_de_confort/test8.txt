@@ -1,0 +1,7 @@
+6
+deplacement continu
+rotation crans
+angle 45
+vignettage intense
+vitesse 6000
+langue fr

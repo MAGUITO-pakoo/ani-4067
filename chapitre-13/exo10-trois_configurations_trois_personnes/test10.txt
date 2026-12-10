@@ -1,0 +1,5 @@
+3 3
+continu sauts melange
+awa continu 8 melange 6 sauts 5
+bello sauts 9 continu 3 melange 6
+chen melange 7 sauts 8 continu 4

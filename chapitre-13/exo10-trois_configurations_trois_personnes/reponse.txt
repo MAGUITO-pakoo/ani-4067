@@ -1,0 +1,8 @@
+Les classements :
+Awa préfère le continu, Bello et Chen préfèrent les sauts, et les trois classements ne sont pas identiques (IDENTIQUES NON). C'est ça le résultat : les personnes sont différentes. Sur les moyennes, les sauts sont devant (7,3), puis le mélange (6,3), puis le continu (5,0). Mais la moyenne cache qu'Awa a mis le continu en premier avec un 8.
+
+Le compromis :
+Le mélange est deuxième chez tout le monde, mais premier chez personne. Il convient moyennement à tout le monde et pleinement à personne. Aucune configuration n'est première partout (PREMIER_PARTOUT AUCUNE), donc chercher celle qui convient à tous, ça n'existe pas : il faut proposer le choix. Et avec trois personnes seulement, ça ne prouve rien en général.
+
+L'ordre des essais :
+Les notes baissent avec le rang de passage : 8,0 au premier essai, 5,6 au deuxième et 5,0 au troisième. La fatigue s'accumule, donc la dernière configuration essayée part avec un handicap. Pour l'éviter, il ne faut pas faire essayer les configurations dans le même ordre à tout le monde : on change l'ordre d'une personne à l'autre, et on laisse une pause entre deux essais.

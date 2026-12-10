@@ -1,0 +1,8 @@
+Le moment d'arrêt :
+Il fallait arrêter à 150 secondes, au premier signe : le silence de la personne. À ce moment-là j'aurais dû lui enlever le casque. Après ça, il y a 150 secondes de trop sur 300, la moitié de l'essai.
+
+La cause probable :
+Le silence arrive pendant la marche constante (de 110 à 170 secondes), qui est peu risquée. Mais juste avant, la personne a eu 15 secondes d'accélération (de 60 à 75) puis 35 secondes de rotation (de 75 à 110). Ça fait 50 secondes de conflit avant l'arrêt. Le mal au cœur s'accumule et se voit plus tard, donc le mouvement pendant lequel on le voit n'est pas celui qui l'a causé.
+
+Les trois questions :
+1. « Est-ce que ça va ? » 2. « À quel moment est-ce que tu as commencé à te sentir mal ? » 3. « Sur dix, quelle gêne tu as ressentie ? ». La première ne sert à rien, on répond oui par politesse. La troisième donne un chiffre, mais sans dire quand. La deuxième est la seule exploitable, parce qu'elle donne un moment précis qu'on peut comparer avec le journal.
