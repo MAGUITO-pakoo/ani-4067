@@ -1,0 +1,8 @@
+La carte du lieu :
+Pour une carte qu'on consulte de temps en temps, je garderais l'ancrage à la main. Tant qu'on n'en a pas besoin elle ne gêne pas, et quand on veut s'orienter on lève le bras et elle est là, comme une montre ou une tablette. En la rapprochant de ses yeux on la lit mieux, et dès qu'on baisse le bras elle sort de la vue. Au monde, il faudrait retourner à l'endroit où on l'a laissée, et à la tête elle resterait collée au regard, donc je trouve que ça ne va pas pour un objet qu'on ne regarde que par moments.
+
+Le corps :
+À l'image 2, seule la tête a tourné, elle est passée au lacet 1 mais elle n'a pas changé de position. Le panneau du corps est donc resté exactement au même endroit, en (0, -400), il n'a pas pivoté avec la tête. Comme il est maintenant sur le côté de la tête et plus devant, il est HORS de la vue. C'est ce qu'on veut : il ne suit pas le regard, il suit seulement où on est, comme une ceinture d'outils. On ne le voit pas quand on regarde ailleurs, mais il n'a pas disparu, on le retrouve en tournant la tête ou en baissant les yeux.
+
+La tête :
+Le panneau de la tête est toujours VU parce qu'il tourne avec la tête, donc il garde le même décalage dans la vue à chaque image. Mais c'est justement le problème : si on tourne la tête pour le regarder, il tourne aussi et il s'éloigne du centre, on court derrière sans jamais l'attraper. Au final on doit garder les yeux en coin pour le lire, ce qui fatigue vite, et en plus il reste devant tout ce qu'on regarde vraiment. VU veut juste dire qu'il est dans le champ, pas qu'on peut le lire confortablement.

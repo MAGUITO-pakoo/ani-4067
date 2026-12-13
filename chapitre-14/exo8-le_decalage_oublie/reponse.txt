@@ -1,0 +1,10 @@
+Ce qu'on entend :
+Aux images 4 à 6 le visiteur a avancé de quatre mètres, mais l'auditeur SANS est resté à la position de la tête du casque, donc à peu près au point de départ. Il entend la source à environ trois mètres (3000, 3001 puis 3000), alors que l'auditeur AVEC la place à 1000, 1004 puis 1414. Le son ne se rapproche jamais, il reste au loin alors qu'on est presque dessus. Et le côté est inversé : à l'image 5 AVEC donne GAUCHE et SANS donne DROITE, puis à l'image 6 c'est l'inverse, DROITE contre GAUCHE. Le visiteur a dépassé la source et il l'entend du mauvais côté.
+
+La correction :
+auditeur.position = positionTete + decalageMonde;
+
+Cette ligne doit être exécutée à chaque image, une fois que le décalage a reçu le déplacement du manche.
+
+Pourquoi personne ne le signale :
+Parce que rien ne casse. Le code est valide, l'auditeur a bien une position, elle est juste fausse, donc il n'y a ni plantage ni message d'erreur. Le son continue de jouer avec un volume et un côté qui paraissent plausibles, et celui qui teste n'a rien pour comparer. En plus l'image est correcte, on voit bien qu'on avance, donc on ne pense pas à vérifier le son, qu'on regarde moins. On ne s'en rend compte qu'en s'approchant de la source et en remarquant qu'elle ne devient jamais plus forte.

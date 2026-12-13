@@ -1,0 +1,8 @@
+Un rayon :
+Entre les positions 3 et 4, l'auditeur passe de x = -150 à x = -100. Avec un seul rayon, celui-ci passe de bloqué à libre d'un coup, donc le volume saute de 300 à 1000 millièmes et la coupure de 100 à 1000. On entend un changement brutal, presque un clic, d'un son étouffé à un son net. C'est faux parce que dans une vraie salle on n'a jamais ça : en se déplaçant devant la porte, le son arrive de plus en plus par l'ouverture, et ça devrait monter progressivement.
+
+La porte ouverte :
+À la position 3, en (-150, 300), le rayon seul vers la source est bloqué, il touche le mur juste à gauche de la porte. Mais les deux autres rayons, qui visent des points un peu décalés de la source, passent à travers l'ouverture. Donc 2 rayons sur 3 passent, b3 vaut 1, et on obtient un volume de 767 et une coupure de 700, au lieu du 300 qu'un seul rayon aurait donné. La porte ouverte est prise en compte, le son est étouffé à moitié et pas complètement.
+
+Loin ou caché :
+Un son lointain perd du volume avec la distance mais il garde presque tous ses aigus, il est faible mais net. Un son caché derrière un mur est différent : les graves passent ou contournent l'obstacle mais les aigus sont bloqués, et on entend un son sourd, comme étouffé. Si le module ne baissait que le volume, une source cachée sonnerait comme une source lointaine et on ne comprendrait pas qu'il y a un mur. C'est pour ça qu'il coupe aussi les aigus avec le passe-bas.
