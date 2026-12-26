@@ -1,0 +1,8 @@
+Le silence :
+Quand un hôte s'en va, il ne prévient personne. Si on débranche l'ordinateur, que le WiFi coupe ou qu'on ferme l'application d'un coup, aucun message d'au revoir n'est envoyé. Attendre un message de départ, c'est donc risquer de garder l'hôte dans la liste pour toujours. La seule preuve qu'il est encore là, c'est qu'il continue d'envoyer ses balises, alors je regarde l'âge de sa dernière balise, et au bout de plus de T sans nouvelle je le retire.
+
+Le délai :
+La dernière balise de B02 est arrivée à 1400 et il n'a été retiré qu'à 4500, donc 3100 ms plus tard, soit plus que T qui vaut 3000. D'abord parce que le retrait demande un âge strictement plus grand que T : à 4400 son âge est exactement 3000, il est encore dans la liste. Ensuite parce qu'un hôte parti n'est retiré qu'au passage suivant, quand un événement arrive, et le premier après 4400 est la balise de 4500. Entre-temps il est toujours affiché, par exemple à 4400 avec un âge de 3000.
+
+Le diagnostic :
+La première chose que j'essaie, c'est de me connecter à l'hôte en tapant son adresse à la main, sans passer par la découverte. Si ça marche, mon code de jeu est bon et c'est la diffusion qui est bloquée par le réseau de l'école, donc pas besoin de chercher une faute dans mon code. Si ça ne marche pas non plus, je regarde ensuite un pare-feu qui bloque le port, ou deux machines qui ne sont pas sur le même réseau, et seulement après je relis mon code.

@@ -1,0 +1,8 @@
+Avec la borne :
+Pendant la coupure, mon partenaire voit la personne continuer à avancer un tout petit moment : de 50 à 150 ms elle passe de 60 à 180 mm, soit les 100 ms de la borne à 1,2 mm par ms. Ensuite elle s'arrête et reste figée à 180 mm, de 150 jusqu'à 1000 ms. Comme le délai de disparition est de 1000 ms, à partir de 1100 ms (le silence dépasse alors 1000) elle n'est plus dessinée du tout, elle est ABSENTE.
+
+Sans la borne :
+Sans la borne la personne ne s'arrête jamais et continue de glisser à la même vitesse : 240 mm à 200 ms, 1200 à 1000, 1920 à 1600. Elle sort de la salle autour de 1667 ms, puisqu'elle passe de 1920 à 2040 mm entre 1600 et 1700 et que la salle fait 2000 de demi-largeur. À 2000 ms elle est à 2400 mm, 40 cm dans le mur, alors qu'en vrai elle est peut-être juste restée là où le réseau a coupé. Et il y a deux lignes DEHORS au total pour cette version, contre zéro avec la borne.
+
+Plausible :
+Une tête qui s'arrête a l'air de quelqu'un qui s'est immobilisé, et ça arrive tout le temps, alors que quelqu'un qui continue de glisser à vitesse constante pendant une seconde et traverse les murs n'a rien de naturel. Mais on ne peut pas non plus la laisser figée pour toujours, parce que si plus rien n'arrive depuis longtemps c'est qu'elle est sûrement partie, puisque personne ne dit qu'il s'en va. Au bout du délai de silence, je la retire plutôt que de montrer quelqu'un qui n'est peut-être plus là.
