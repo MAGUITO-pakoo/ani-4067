@@ -1,0 +1,7 @@
+Ce que j'ai mesuré :
+
+Les fausses alertes :
+La scène 2 prend 18 ms en Debug, ce qui dépasse le budget de 11,1 ms à 90 images par seconde, mais seulement 10,4 ms en Release, donc elle tient. Si je n'avais mesuré qu'en Debug, j'aurais cru à un vrai problème et j'aurais passé du temps à optimiser une scène qui n'en avait pas besoin, en plus de risquer de rendre le code plus compliqué pour rien. Ici il y a une fausse alerte sur cinq scènes, alors que les deux vrais problèmes, les scènes 3 et 5, restent trop lents même en Release.
+
+On mesure ce qu'on livre :
+Désormais je mesurerai en Release, parce que c'est la version que les gens vont vraiment lancer. Le Debug garde des vérifications et ne fait pas d'optimisations, donc il ne mesure pas la même chose, et ses chiffres sont toujours trop pessimistes, comme on le voit avec le rapport de 1,55 sur les temps d'image. Je garde quand même le Debug pour chercher les bugs, mais jamais pour décider quoi optimiser.

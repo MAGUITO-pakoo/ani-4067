@@ -1,0 +1,8 @@
+La taille nulle :
+Quand une taille est nulle ou négative, comme à la ligne 3 où la hauteur du mur vaut 0, mon chargeur ignore la ligne et le dit (3 IGNOREE TAILLE). Je ne corrige pas parce que je ne peux pas deviner la bonne valeur, 1 ? 0.1 ? Je préfère ça à un chargement silencieux, car un élément de taille nulle serait bien dans le lieu mais invisible, et personne ne comprendrait pourquoi un mur manque ou pourquoi on le sent en marchant dedans.
+
+L'orientation :
+Ici il y a deux cas. Si l'orientation n'est pas tout à fait normalisée, comme à la ligne 4 où sa longueur est d'environ 1,08, je la corrige en divisant les quatre composantes par cette longueur, et je l'affiche (4 CORRIGEE 0.0000 0.5547 0.0000 0.8321). On sait quelle rotation la personne voulait, il manque juste la mise à l'échelle, donc corriger ne risque rien. Par contre si la longueur est quasi nulle, comme à la ligne 8 avec (0, 0, 0, 0), il n'y a plus aucune rotation à retrouver, alors j'ignore la ligne. Charger sans rien dire une orientation non normalisée déformerait l'objet à l'affichage, et ce genre de bug est dur à retrouver.
+
+La ligne tronquée :
+La ligne 5 n'a que 12 mots au lieu de 13, donc mon chargeur l'ignore (5 IGNOREE TRONQUEE) et le fichier continue de se charger. On ne sait pas quel champ a disparu, donc la position, la taille ou l'orientation pourraient être décalées, et si je chargeais quand même je mettrais des valeurs fausses sans le dire. En ignorant et en affichant la ligne, on voit tout de suite où le fichier est abîmé. Et son identifiant n'est pas réservé, c'est pour ça que le compteur PROCHAIN reste calculé sur les éléments vraiment chargés.

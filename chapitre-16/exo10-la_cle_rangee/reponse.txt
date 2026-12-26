@@ -1,0 +1,11 @@
+Date de création :
+J'ai créé ma clé définitive le 26/12/2026, avec keytool, en RSA 2048 bits et une validité de 10000 jours (jusqu'en mai 2054).
+
+Empreinte :
+SHA-256 : 65:78:9A:0C:20:A6:A1:91:DC:12:A8:C8:20:9D:D9:A3:81:A5:F5:71:B4:B6:9E:40:EB:4B:EC:F9:3E:69:21:F4
+
+Les trois copies :
+La première copie est sur mon ordinateur, dans E:\AN-ING4\coffre, en dehors du dépôt de code. La deuxième est à la racine du disque E:, dans un autre dossier que la première. La troisième est sur mon téléphone, un Tecno Spark 20, donc hors de mon ordinateur. Aucune des trois n'est dans le dépôt. Je sais que les deux premières sont sur le même disque, c'est le point faible : si le disque E: tombe en panne, il me reste la copie du téléphone.
+
+Le mot de passe :
+Le mot de passe est écrit dans mon cahier, sur papier. Je l'ai sorti du bloc-notes de mon téléphone, parce que le téléphone contient une copie de la clé et que les deux ne doivent pas être au même endroit. Il n'est donc ni sur mon ordinateur, ni sur le téléphone, ni à côté d'une copie de la clé. Je ne l'écris pas ici, ni dans aucun autre fichier de ce rendu.
